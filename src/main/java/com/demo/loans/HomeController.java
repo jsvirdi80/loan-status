@@ -1,4 +1,4 @@
-package com.iob.demo;
+package com.demo.loans;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.SpringBootVersion;

@@ -3,7 +3,7 @@ applications:
 - name: loan-app
   memory: 1G
   instances: 1
-  path: target/iob-loan-status.jar
+  path: target/loan-status.jar
   random-route: true
   buildpacks:
   - java_buildpack_offline

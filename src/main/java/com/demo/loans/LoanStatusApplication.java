@@ -1,4 +1,4 @@
-package com.iob.demo;
+package com.demo.loans;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

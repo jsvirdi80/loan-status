@@ -1,4 +1,4 @@
-package com.iob.demo;
+package com.demo.loans;
 
 public class Loan {
 

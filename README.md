@@ -1,4 +1,4 @@
-# IOB Loan Status (demo app)
+# Loan Status (demo app)
 
 A small Spring Boot **2.7.18 / Java 8** web app, kept old on purpose for the Tanzu Platform modernisation demo:
 assess in Tanzu Hub, upgrade with Application Advisor (`cf repo`), push, restage.

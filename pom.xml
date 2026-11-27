@@ -13,10 +13,10 @@
         <relativePath/>
     </parent>
 
-    <groupId>com.iob.demo</groupId>
-    <artifactId>iob-loan-status</artifactId>
+    <groupId>com.demo.loans</groupId>
+    <artifactId>loan-status</artifactId>
     <version>1.0.0</version>
-    <name>iob-loan-status</name>
+    <name>loan-status</name>
     <description>Sample loan status web app for the Tanzu Platform modernisation demo</description>
 
     <properties>
@@ -48,7 +48,7 @@
     </dependencies>
 
     <build>
-        <finalName>iob-loan-status</finalName>
+        <finalName>loan-status</finalName>
         <plugins>
             <plugin>
                 <groupId>org.springframework.boot</groupId>
